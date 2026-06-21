@@ -1,0 +1,8 @@
+﻿# Visual Studio build files
+Debug/
+x64/
+Release/
+*.user
+*.suo
+*.vs/
+.vs/
