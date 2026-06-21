@@ -6,3 +6,6 @@ Release/
 *.suo
 *.vs/
 .vs/
+v16/
+*.db
+*.ipch
